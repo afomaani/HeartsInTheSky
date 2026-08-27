@@ -1,16 +1,45 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# ✈️ Hearts in the Sky
 
-Currently, two official plugins are available:
+**Hearts in the Sky** is a Southwest Airlines-inspired in-flight web game built with React, JavaScript, HTML, and CSS.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Players control an airplane as it flies through the sky, collecting hearts while avoiding birds. As the player's score increases, the game progressively speeds up and becomes more challenging.
 
-## React Compiler
+## 🎮 How to Play
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Collect hearts to increase your score.
+- Avoid birds while flying.
+- Use the keyboard to control the airplane's altitude.
+- Hitting a bird counts as one strike.
+- After hitting 3 birds, the game ends.
+- The game progressively gets faster as your score increases.
+- After a game over, restart and try to beat your previous score.
 
-## Expanding the ESLint configuration
+### Controls
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Key            | Action                  |
+| -------------- | ----------------------- |
+| `↑` Up Arrow   | Fly upward              |
+| `W`            | Fly upward              |
+| `Spacebar`     | Fly upward              |
+| `↓` Down Arrow | Fly downward            |
+| `S`            | Fly downward            |
+| `R`            | Restart after game over |
+
+## 🚀 Running the Game Locally
+
+### Prerequisites
+
+Before running the project, make sure you have the following installed:
+
+- [Node.js](https://nodejs.org/)
+- npm (included with Node.js)
+- A modern web browser such as Chrome, Edge, or Firefox
+
+You can verify that Node.js and npm are installed by running:
+
+```bash
+node --version
+npm --version
+```
