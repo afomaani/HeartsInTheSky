@@ -2,11 +2,9 @@
 
 # ✈️ Hearts in the Sky
 
-**Hearts in the Sky** is a Southwest Airlines-inspired in-flight web game built with React, JavaScript, HTML, and CSS.
+Hi user!! My name is Afoma, and I made **Hearts in the Sky**, a Southwest Airlines-inspired in-flight web game built using React, JavaScript, HTML, and CSS!
 
-Players control an airplane as it flies through the sky, collecting hearts while avoiding birds. As the player's score increases, the game progressively speeds up and becomes more challenging.
-
-## 🎮 How to Play
+## 🎮 Objective
 
 - Collect hearts to increase your score.
 - Avoid birds while flying.
@@ -35,7 +33,9 @@ Before running the project, make sure you have the following installed:
 
 - [Node.js](https://nodejs.org/)
 - npm (included with Node.js)
-- A modern web browser such as Chrome, Edge, or Firefox
+- A modern web browser (Chrome, Edge, or Firefox)
+
+Happy flying!! 🥳💃✈️
 
 You can verify that Node.js and npm are installed by running:
 
